@@ -1,61 +1,55 @@
-<div align="center">
+﻿<div align="center">
 
 [![LightFeather — C++ / DirectX 11 game engine & tools](https://raw.githubusercontent.com/LightFeatherGame/.github/main/profile/banner.svg)](https://github.com/LightFeatherGame)
 
 # LightFeather
 
-**Lightweight, modular C++17 building blocks for Windows games.**
+Modular C++17 libraries for building Windows games with DirectX 11.
 
-Small libraries you can read, compose, and ship — shaped by a real game, not just demos.
+[![Platform](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)](https://github.com/orgs/LightFeatherGame/repositories)
+[![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://github.com/orgs/LightFeatherGame/repositories)
+[![DirectX 11](https://img.shields.io/badge/DirectX_11-107C10?style=flat-square&logoColor=white)](https://github.com/orgs/LightFeatherGame/repositories)
+[![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)](https://github.com/LightFeatherGame/lightfeather-engine/blob/main/LICENSE)
 
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D4?logo=windows&logoColor=white)](https://github.com/LightFeatherGame)
-[![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=c%2B%2B&logoColor=white)](https://github.com/LightFeatherGame)
-[![Graphics](https://img.shields.io/badge/graphics-DirectX%2011-107C10?logoColor=white)](https://github.com/LightFeatherGame)
-[![License](https://img.shields.io/badge/license-MIT-2ea44f)](https://github.com/LightFeatherGame/lightfeather-engine/blob/main/LICENSE)
+[Engine](https://github.com/LightFeatherGame/lightfeather-engine) · [Renderer](https://github.com/LightFeatherGame/lightfeather-renderer) · [Input](https://github.com/LightFeatherGame/lightfeather-input) · [UI](https://github.com/LightFeatherGame/lightfeather-ui) · [Data](https://github.com/LightFeatherGame/lightfeather-data) · [Math](https://github.com/LightFeatherGame/lightfeather-math) · [Pathfinding](https://github.com/LightFeatherGame/lightfeather-pathfinding)
 
 </div>
 
----
+## Libraries
 
-## What is LightFeather?
+| Library | Purpose | Version |
+|:--|:--|:--:|
+| [**lightfeather-engine**](https://github.com/LightFeatherGame/lightfeather-engine) | Win32 window, game loop, `IGame` interface, frame pacing | `1.1.0` |
+| [**lightfeather-renderer**](https://github.com/LightFeatherGame/lightfeather-renderer) | DX11 batched 2D/3D rendering, HDR bloom, FXAA, tonemap | `1.2.0` |
+| [**lightfeather-input**](https://github.com/LightFeatherGame/lightfeather-input) | Keyboard, mouse, XInput/DirectInput, bindings, chords, text input | `1.0.0` |
+| [**lightfeather-ui**](https://github.com/LightFeatherGame/lightfeather-ui) | Immediate-mode UI, built-in vector font, focus/navigation | `1.0.0` |
+| [**lightfeather-data**](https://github.com/LightFeatherGame/lightfeather-data) | Typed key-value storage for configs/saves (`.dat` / `.cfg`, CRC32C) | `1.0.0` |
+| [**lightfeather-math**](https://github.com/LightFeatherGame/lightfeather-math) | Vectors, matrices, rects, collision, deterministic-friendly RNG | `1.0.0` |
+| [**lightfeather-pathfinding**](https://github.com/LightFeatherGame/lightfeather-pathfinding) | Header-only A*/JPS/Dijkstra, flow fields, LOS string-pulling | `1.0.0` |
 
-LightFeather is a focused C++ / DirectX 11 stack for building games on Windows. The goal is simple: **keep the core understandable, keep dependencies explicit, and make real-time graphics, input, and UI code pleasant to work with.**
-
-Each piece is a small library with a clear responsibility. Use the whole stack together, or pick the parts you need.
-
-## The Stack
-
-| Project | What it does | Version |
-|---|---|---|
-| [**lightfeather-engine**](https://github.com/LightFeatherGame/lightfeather-engine) | Core engine: Win32 window, game loop, `IGame` interface, low-latency frame pacing. | `v1.1.0` |
-| [**lightfeather-renderer**](https://github.com/LightFeatherGame/lightfeather-renderer) | DirectX 11 renderer: batched 2D, indexed 3D meshes, HDR bloom / FXAA / tonemap post-processing. | `v1.2.0` |
-| [**lightfeather-input**](https://github.com/LightFeatherGame/lightfeather-input) | Keyboard, mouse, XInput/DirectInput gamepad, action bindings, contexts, chords, text input. | `v1.0.0` |
-| [**lightfeather-ui**](https://github.com/LightFeatherGame/lightfeather-ui) | Immediate-mode UI with a built-in vector font, focus/navigation, and renderer/input backends. | `v1.0.0` |
-| [**lightfeather-data**](https://github.com/LightFeatherGame/lightfeather-data) | Typed key-value store for configs/saves: arena + CRC32C, binary (`.dat`) and text (`.cfg`) formats. | `v1.0.0` |
-| [**lightfeather-math**](https://github.com/LightFeatherGame/lightfeather-math) | Vectors, matrices, rects, collision helpers, and deterministic-friendly RNG utilities. | `v1.0.0` |
-| [**lightfeather-pathfinding**](https://github.com/LightFeatherGame/lightfeather-pathfinding) | Header-only pathfinding: A* / JPS / Dijkstra / flow fields / LOS string-pulling. | `v1.0.0` |
-
-## Built with LightFeather
+## Games
 
 | Project | Description |
-|---|---|
-| [**hunters-and-ducks**](https://github.com/LightFeatherGame/hunters-and-ducks) | 3D first-person duck hunting game — the reference game built on the full LightFeather stack. |
-| [**shadow-heist**](https://github.com/LightFeatherGame/shadow-heist) | Top-down stealth roguelike built on LightFeather Engine. |
-| [**forest_survival**](https://github.com/LightFeatherGame/forest_survival) | Forest Survival 3D — standalone LightFeather game. |
+|:--|:--|
+| [**hunters-and-ducks**](https://github.com/LightFeatherGame/hunters-and-ducks) | 3D first-person duck hunting game built on the full LightFeather stack |
+| [**shadow-heist**](https://github.com/LightFeatherGame/shadow-heist) | Top-down stealth roguelike |
+| [**forest_survival**](https://github.com/LightFeatherGame/forest_survival) | 3D forest survival game |
 
 ## Architecture
 
 ```mermaid
-flowchart TD
-    Game["Your game<br/><small>game logic · scenes · UI</small>"]
+flowchart LR
+    Game["Game"]
 
-    Engine["lightfeather-engine<br/><small>window · loop · frame pacing</small>"]
-    Renderer["lightfeather-renderer<br/><small>DX11 · 2D/3D · post FX</small>"]
-    Input["lightfeather-input<br/><small>keyboard · mouse · gamepad</small>"]
-    UI["lightfeather-ui<br/><small>immediate-mode widgets</small>"]
-    Data["lightfeather-data<br/><small>config · saves</small>"]
-    Path["lightfeather-pathfinding<br/><small>A* · JPS · flow fields</small>"]
-    Math["lightfeather-math<br/><small>math primitives</small>"]
+    subgraph Stack["LightFeather"]
+        Engine["engine<br/><sub>window · loop · pacing</sub>"]
+        Renderer["renderer<br/><sub>DX11 · 2D/3D · post FX</sub>"]
+        Input["input<br/><sub>keyboard · mouse · gamepad</sub>"]
+        UI["ui<br/><sub>immediate-mode</sub>"]
+        Data["data<br/><sub>config · saves</sub>"]
+        Math["math<br/><sub>vectors · matrices · RNG</sub>"]
+        Path["pathfinding<br/><sub>A* · JPS · flow fields</sub>"]
+    end
 
     Game --> Engine
     Game --> Path
@@ -63,24 +57,14 @@ flowchart TD
     Engine --> Input
     Engine --> UI
     Engine --> Data
-    Engine --> Math
     Renderer --> Math
     Input --> Math
+    Engine --> Math
     UI --> Renderer
     UI --> Input
 ```
 
-## Design Principles
-
-- **Modular.** Each library has a small surface area and can be used on its own.
-- **Readable C++.** C++17, named constants, straightforward data flow — no magic.
-- **Windows-native.** Win32 + DirectX 11, with DirectWrite / XInput / DirectInput where it makes sense.
-- **Practical performance.** Batched rendering, waitable swap chain / low-latency present mode, lightweight data formats.
-- **Game-first.** APIs are shaped by a real shipping game, not just isolated demos.
-
 ## Quick Start
-
-The fastest way to see the stack in action is the reference game:
 
 ```powershell
 git clone --recurse-submodules https://github.com/LightFeatherGame/hunters-and-ducks.git
@@ -88,18 +72,6 @@ cd hunters-and-ducks
 .\run.bat
 ```
 
-> Most repositories are C++17 / DirectX 11 Windows projects. See each repo's README for build details and CMake options.
-
-## Explore the Repositories
-
 <div align="center">
-
-[Browse all repositories →](https://github.com/orgs/LightFeatherGame/repositories)
-
-</div>
-
----
-
-<div align="center">
-<sub>LightFeather · C++17 · DirectX 11 · Windows · MIT</sub>
+<sub>C++17 · DirectX 11 · Win32 · MIT</sub>
 </div>
